@@ -1,8 +1,8 @@
 ### Intro
 Service Fabric Cluster provides a fault-tolerant decentralized peer-to-peer based cluster membership service with no single point of failure or single point of bottleneck. It does this using gossip protocols and an automatic failure detector.
 
-### Terms
-Cluster Member
+## Terms
+###Cluster Member
 
 A logical member of a cluster. There could be multiple nodes on a physical machine. Defined by a member id.
 
