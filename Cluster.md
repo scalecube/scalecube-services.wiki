@@ -22,7 +22,7 @@ The failure detector is responsible for trying to detect if a node is unreachabl
 
 The Service Fabric I/O cluster is a separate jar file. Make sure that you have the following dependency in your project:
 
-#####Maven:
+## Getting Started with Maven:
 ```xml
 <dependency>
   <groupId>io.servicefabric</groupId>
@@ -31,9 +31,7 @@ The Service Fabric I/O cluster is a separate jar file. Make sure that you have t
  </dependency>
 ```
 
-
-
-###Simple Cluster examples:
+##Simple Cluster examples:
 setting up cluster nodes A and B while A is seed node and B use A as seed:
 ```java
     // create cluster member A on port 3000 and join as seed member
