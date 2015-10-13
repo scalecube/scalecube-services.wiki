@@ -1,5 +1,5 @@
 ### Intro
-Service Fabric Cluster provides a fault-tolerant decentralized peer-to-peer based cluster membership service with no single point of failure or single point of bottleneck. It does this using gossip protocols and an automatic failure detector.
+Scale Cube I/O Cluster provides a fault-tolerant decentralized peer-to-peer based cluster membership service with no single point of failure or single point of bottleneck. It does this using gossip protocols and an automatic failure detector.
 
 ## Terms
 ####Cluster Member
@@ -20,7 +20,7 @@ The failure detector is responsible for trying to detect if a node is unreachabl
 
 ##Preparing Your Project for Clustering
 
-The Service Fabric I/O cluster is a separate jar file. Make sure that you have the following dependency in your project:
+The Scale Cube I/O cluster is a separate jar file. Make sure that you have the following dependency in your project:
 
 Getting Started with Maven:
 ```xml
