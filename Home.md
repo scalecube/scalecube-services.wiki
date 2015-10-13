@@ -29,7 +29,7 @@ Service Provisioning and interconnect <a target="_blank" href="https://en.wikipe
             Scale Cube I/O Cluster provides a fault-tolerant decentralized peer-to-peer based cluster membership service with no single point of failure or single point of bottleneck.
             It does this using gossip protocols and an automatic failure detector.
         </li>
-        <li><a href="Cluster.html" title="Service Fabric Cluster Transport">Scale Cube I/O Cluster Transport:</a>
+        <li><a href="Cluster.html" title="Scale Cube I/O Cluster Transport">Scale Cube I/O Cluster Transport:</a>
             Service Fabric Cluster provides a method to communicate between cluster members and exchange bi-directional communications.
             the cluster communication is based on netty that provides Better throughput and lower latency communication.
         </li>
