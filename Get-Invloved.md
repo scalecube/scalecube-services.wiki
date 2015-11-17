@@ -1,6 +1,6 @@
-### Use the service fabric and give us feedback
+### Use the ScaleCube and give us feedback
 
-Using The Service Fabric, asking (and sometimes answering) questions, reporting bugs and making feature requests are critical parts of all Open Source Projects. Your feedback is critical for us and we would love to hear what you have to say.
+Using the ScaleCube, asking (and sometimes answering) questions, reporting bugs and making feature requests are critical parts of all Open Source Projects. Your feedback is critical for us and we would love to hear what you have to say.
 
 ### Contribute Back
 Beyond simple user activities, it's great to see users becoming contributors by helping with the development of the project. This can mean getting involved with the discussions on the development, answering other users' questions, providing patches for bugfixes or features, and helping to improve the documentation.
