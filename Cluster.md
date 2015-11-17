@@ -1,4 +1,4 @@
-Please refer to the cluster overview and getting started guide at [scalecube.io](http://scalecube.io/).
+Please refer to the ScaleCube Cluster overview and getting started guide at [scalecube.io](http://scalecube.io/).
 
 ####Cluster ([Code](https://github.com/servicefabric/servicefabric/blob/v0.0.4/cluster/src/main/java/io/servicefabric/cluster/ICluster.java))
 
