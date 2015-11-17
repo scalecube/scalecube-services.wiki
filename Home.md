@@ -23,20 +23,8 @@ Service Provisioning and interconnect <a target="_blank" href="https://en.wikipe
 * Takes advantage of the JVM and scales over available cores
 * Embeddable to existing Java applications
 
-### Scale Cube I/O Components:
+### ScaleCube Modules:
 
-<li><a href="Cluster.html" title="Scale Cube I/O Cluster">Scale Cube I/O Cluster:</a>
-            Scale Cube I/O Cluster provides a fault-tolerant decentralized peer-to-peer based cluster membership service with no single point of failure or single point of bottleneck.
-            It does this using gossip protocols and an automatic failure detector.
-        </li>
-        <li><a href="Cluster.html" title="Scale Cube I/O Cluster Transport">Scale Cube I/O Cluster Transport:</a>
-            Service Fabric Cluster provides a method to communicate between cluster members and exchange bi-directional communications.
-            the cluster communication is based on netty that provides Better throughput and lower latency communication.
-        </li>
-        <li><a href="Cluster.html" title="Scale Cube I/O Failure Detector">Scale Cube I/O Failure Detector:</a>
-            Failure Detector and Cluster Membership are valuable components for system management, replication, load balancing, group communication
-            services, various consensus algorithms and other distributed services which rely on reasonably accurate detection of failed members. At scale,
-            failure becomes common rather than exceptional; hardware fails, networks become congested, network links fail. Libraries capable of extremely
-            high throughput and extremely low latency are meaningless if the systems they run on or communicate with fail. Failure detectors are a central
-            component in a fault-tolerant distributed systems running over unreliable asynchronous networks.
-        </li>
+* [ScaleCube Cluster](https://github.com/scalecube/scalecube/wiki/Cluster) ScaleCube Cluster provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
+
+* [ScaleCube Transport](https://github.com/scalecube/scalecube/wiki/Transport) ScaleCube Transport provides a method to communicate between cluster members and exchange bi-directional communications. The transport component is based on netty that provides better throughput and lower latency communication.
