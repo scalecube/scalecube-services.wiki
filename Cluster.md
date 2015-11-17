@@ -1,4 +1,4 @@
-Please refer to the ScaleCube Cluster overview and getting started guide at [scalecube.io](http://scalecube.io/).
+Please refer to the ScaleCube overview and getting started guide at [scalecube.io](http://scalecube.io/).
 
 ####Cluster ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/ICluster.java))
 
