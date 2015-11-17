@@ -1,3 +1,5 @@
+Please refer to the ScaleCube overview and getting started guide at [scalecube.io](http://scalecube.io/).
+
 ### Transport ([Code](https://github.com/servicefabric/servicefabric/blob/v0.0.4/transport/src/main/java/io/servicefabric/transport/ITransport.java))
 
 ``` java
