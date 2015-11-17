@@ -1,8 +1,23 @@
 Please refer to the ScaleCube overview and getting started guide at [scalecube.io](http://scalecube.io/).
 
-####Cluster ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/ICluster.java))
+####Cluster.newInstance() ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/Cluster.java))
+
+Instantiation of cluster:
+
+``` java
+public final class Cluster implements ICluster {
+  public static Cluster newInstance() {...}
+  public static Cluster newInstance(int port) {...}
+  public static Cluster newInstance(int port, String seedMembers) {...}
+  public static Cluster newInstance(String memberId, int port, String seedMembers) {...}
+  public static Cluster newInstance(ClusterConfiguration config) {...}
+}
+```
+
+####ICluster ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/ICluster.java))
 
 The main cluster interface:
+
 ``` java
 public interface ICluster {
   void send(ClusterMember member, Message message);
