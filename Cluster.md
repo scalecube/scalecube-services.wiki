@@ -1,6 +1,6 @@
 Please refer to the ScaleCube Cluster overview and getting started guide at [scalecube.io](http://scalecube.io/).
 
-####Cluster ([Code](https://github.com/servicefabric/servicefabric/blob/v0.0.4/cluster/src/main/java/io/servicefabric/cluster/ICluster.java))
+####Cluster ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/ICluster.java))
 
 The main cluster interface:
 ``` java
@@ -10,7 +10,8 @@ public interface ICluster {
   Observable<Message> listen();
   IGossipProtocol gossip();
   IClusterMembership membership();
-  ICluster join();
+  ListenableFuture<ICluster> join();
+  ICluster joinAwait();
   ListenableFuture<Void> leave();
 }
 ```
