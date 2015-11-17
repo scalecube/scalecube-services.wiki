@@ -1,7 +1,8 @@
-Please refer to the [Cluster documentation](http://scalecube.io/).
+Please refer to the cluster overview and getting started guide at [scalecube.io](http://scalecube.io/).
+
 ####Cluster ([Code](https://github.com/servicefabric/servicefabric/blob/v0.0.4/cluster/src/main/java/io/servicefabric/cluster/ICluster.java))
 
-the main cluster interface: 
+The main cluster interface:
 ``` java
 public interface ICluster {
   void send(ClusterMember member, Message message);
