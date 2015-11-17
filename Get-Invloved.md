@@ -8,7 +8,7 @@ Beyond simple user activities, it's great to see users becoming contributors by 
 ### Become a committer
 We love to see contributors showing the commitment that means we can make you a committer and invite you join in to shape the future of a project.
 
-How does one show commitment?
+_How does one show commitment?_
 
 Get involved and contribute, provide patches for documentation, submit code patches. Answering other users' questions is a great way to get started, or suggesting patches or improvements to the project website.
 
