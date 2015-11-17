@@ -1,6 +1,6 @@
-# Welcome to Scale Cube I/O.
+# Welcome to ScaleCube
 
-Scale Cube I/O is a framework through which a set of distributed <a target="_blank" href="https://en.wikipedia.org/wiki/Microservices">microservices</a>  are connected in such as way that they resemble a fabric when viewed collectively.
+ScaleCube is a framework through which a set of distributed <a target="_blank" href="https://en.wikipedia.org/wiki/Microservices">microservices</a>  are connected in such as way that they resemble a fabric when viewed collectively.
         The Scale Cube I/O enables <a target="_blank" href="https://en.wikipedia.org/wiki/Microservices">microservice</a> Developers Rapidly develop Distributed, Responsive, Resilient, Elastic, Reactive applications that scales.
         it is carefully designed to promote asynchronous programming and none-blocking
         and provides set of components which are common building blocks for <a target="_blank" href="https://en.wikipedia.org/wiki/Microservices">microservices</a> architecture.
