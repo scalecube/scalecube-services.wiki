@@ -30,3 +30,28 @@ public interface ICluster {
   ListenableFuture<Void> leave();
 }
 ```
+
+####IClusterMembership ([Code](https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/IClusterMembership.java))
+
+Cluster membership interface:
+
+``` java
+public interface IClusterMembership {
+  List<ClusterMember> members();
+  ClusterMember member(String id);
+  ClusterMember localMember();
+  Observable<ClusterMember> listenUpdates();
+  boolean isLocalMember(ClusterMember member);
+}
+```
+
+#### IGossipProtocol ([Code] (https://github.com/scalecube/scalecube/blob/v0.0.5/cluster/src/main/java/io/scalecube/cluster/gossip/IGossipProtocol.java))
+
+Gossip protocol interface:
+
+``` java
+public interface IGossipProtocol {
+  void spread(Message message);
+  Observable<Message> listen();
+}
+```
