@@ -20,6 +20,6 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 
 ### ScaleCube Modules:
 
-* [ScaleCube Cluster](https://github.com/scalecube/scalecube/wiki/Cluster) provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
+* ScaleCube Cluster: provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
 
-* [ScaleCube Transport](https://github.com/scalecube/scalecube/wiki/Transport) provides a method to communicate between cluster members and exchange bi-directional communications. The transport component is based on netty that provides better throughput and lower latency communication.
+* ScaleCube Transport: provides a method to communicate between cluster members and exchange bi-directional communications. The transport component is based on netty that provides better throughput and lower latency communication.
