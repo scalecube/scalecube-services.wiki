@@ -10,4 +10,4 @@ ScaleCube project team uses [Google code style](http://google.github.io/stylegui
 * Special package in import order is io.scalecube.
 
 We use [Eclipse code formatter plugin] (https://github.com/krasa/EclipseCodeFormatter#instructions).
-Download [this code style configuration](https://github.com/servicefabric/servicefabric/blob/master/eclipse-java-google-style.xml) and [import order configuration](https://github.com/scalecube/scalecube/blob/master/style.importorder) and configure your IDEA plugin with the settings. Configuration is  also available in the root project folder.
+Download [this code style configuration](https://github.com/servicefabric/servicefabric/blob/master/eclipse-java-google-style.xml) and [import order configuration](https://github.com/scalecube/scalecube/blob/master/style.importorder) and configure your IDEA plugin with those settings. Configuration is  also available in the root project folder.
