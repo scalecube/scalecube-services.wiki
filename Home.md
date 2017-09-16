@@ -18,8 +18,10 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Low latency and high throughput
 * Takes advantage of the JVM and scales over available cores
 * Embeddable to existing Java applications
+* Message Driven based on google-protocol-buffers
 
-### ScaleCube Modules:
+
+### ScaleCube Modules: 
 
 * ScaleCube Cluster: provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
 
