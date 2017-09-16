@@ -20,6 +20,7 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Embeddable to existing Java applications
 * Message Driven based on google-protocol-buffers
 * Natural Circuit-Breaker due to tight integration with scalecube-cluster failure detector.
+* Support Service instance tagging. 
 
 
 ### ScaleCube Modules: 
