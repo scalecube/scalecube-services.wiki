@@ -3,6 +3,8 @@
 **ScaleCube** is **embeddable** microservices framework for the rapid development of distributed, resilient, reactive applications that scales. It connects distributed microservices in a way that resembles a fabric 
 when viewed collectively. It greatly simplifies and streamlines asynchronous programming and provides a tool-set for managing [microservices architecture](http://microservices.io/patterns/index.html). ScaleCube has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
 
+## ScaleCube Modules: 
+
 ### ScaleCube Services Features:
 
 * Provision and interconnect microservices as a unified system (cluster)</li>
@@ -23,8 +25,10 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Support Service instance tagging. 
 
 
-### ScaleCube Modules: 
 
-* ScaleCube Cluster: provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
+###  ScaleCube Cluster: 
+provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
 
-* ScaleCube Transport: provides a method to communicate between cluster members and exchange bi-directional communications. The transport component is based on netty that provides better throughput and lower latency communication.
+
+###  ScaleCube Transport: 
+provides a method to communicate between cluster members and exchange bi-directional communications. The transport component is based on netty that provides better throughput and lower latency communication.
