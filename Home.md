@@ -24,7 +24,18 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Natural Circuit-Breaker due to tight integration with scalecube-cluster failure detector.
 * Support Service instance tagging. 
 
+### How Scalecube can help me?
+Microservices architecture is not a silver bullet and introduces cross-cutting-concerns scale-cube was developed to deal with some of the issues introduced by micro-services architecture:
+ 
+#### Developer tools/IDEs are oriented on building monolithic applications and don’t provide explicit support for developing distributed applications and Testing is more difficult.
 
+with scalecube its possible to develop / tests / simulate distributed a applications within a single JVM instance scalecube so its still possible the regular IDE and existing development tools.
+
+#### Developers must implement the inter-service communication mechanism.
+ScaleCube supports inter-service communication in transparent way in the sense that developers code has very little boilerplate for inter-service communicating. 
+ 
+#### Implementing use cases that span multiple services requires careful coordination between the teams.
+ScaleCube allows you to scale your teams as your micro-services architecture grows. managing the services contracts is very similar to the monolithic approach. in fact its possible to develop a monolithic first approach and only scale on demand. the decision to distribute a service is completely packaging issue with no code changes required.
 
 ###  ScaleCube Cluster: 
 provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
