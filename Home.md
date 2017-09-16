@@ -3,7 +3,7 @@
 **ScaleCube** is **embeddable** microservices framework for the rapid development of distributed, resilient, reactive applications that scales. It connects distributed microservices in a way that resembles a fabric 
 when viewed collectively. It greatly simplifies and streamlines asynchronous programming and provides a tool-set for managing [microservices architecture](http://microservices.io/patterns/index.html). ScaleCube has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
 
-###ScaleCube Features:
+### ScaleCube Features:
 
 * Provision and interconnect microservices as a unified system (cluster)</li>
 * API Gateway to transparently provision API via bi-directional async messaging for consumers such as Web, Mobile, Servers etc.
