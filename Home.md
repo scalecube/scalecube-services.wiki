@@ -19,6 +19,7 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Takes advantage of the JVM and scales over available cores
 * Embeddable to existing Java applications
 * Message Driven based on google-protocol-buffers
+* Natural Circuit-Breaker due to tight integration with scalecube-cluster failure detector.
 
 
 ### ScaleCube Modules: 
