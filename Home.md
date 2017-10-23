@@ -1,5 +1,9 @@
 # Welcome to ScaleCube
 
+Developing distributed applications at scale is not a simple task and feels unnatural as it hides inherent risks and complexities. Microservices is not a silver bullet. it involves dealing with cross-cutting concerns that are inherent to the architecture - one of the main concerns that come with microservices architecture is the stability of the overall system teams will usually prefer a natural growth as stability evolves rather than scaling from day one. 
+
+Developing debugging and testing microservices at scale might become an almost impossible task for smaller development teams, usually, its a practice saved to the big guys. one alternative is to give-up on microservices architecture at first and refactor later which slows down the team productivity. with scalecube you don't have to give up on microservices! scalecube allows you to enjoy both worlds. it separates between the logical entity of a service and its physical attributes. you can now develop the system on same JVM as you would with a monolith and re-package its modules when you feel ready or required to scale. at that point with scalecube breaking the monolith becomes a packaging task rather than a refactoring task.
+
 **ScaleCube** is **embeddable** microservices framework for the rapid development of distributed, resilient, reactive applications that scales. It connects distributed microservices in a way that resembles a fabric 
 when viewed collectively. It greatly simplifies and streamlines asynchronous programming and provides a tool-set for managing [microservices architecture](http://microservices.io/patterns/index.html). ScaleCube has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
 
@@ -15,7 +19,7 @@ when viewed collectively. It greatly simplifies and streamlines asynchronous pro
 * Modular, flexible deployment models and topology
 * Zero configuration, automatic peer-to-peer service discovery using gossip
 * Simple non-blocking, asynchronous programming model
-* Resilient due to failure detection, fault tolerance and elasticity
+* Resilient due to failure detection, fault tolerance, and elasticity
 * Routing and balancing strategies for both stateless and stateful services
 * Low latency and high throughput
 * Takes advantage of the JVM and scales over available cores
@@ -29,16 +33,16 @@ Microservices architecture is not a silver bullet and introduces cross-cutting-c
  
 #### Developer tools/IDEs are oriented on building monolithic applications and don’t provide explicit support for developing distributed applications and Testing is more difficult.
 
-with scalecube its possible to develop / tests / simulate distributed a applications within a single JVM instance scalecube so its still possible the regular IDE and existing development tools.
+with scalecube its possible to develop / tests / simulate distributed applications within a single JVM instance scalecube so it's still possible the regular IDE and existing development tools.
 
 #### Developers must implement the inter-service communication mechanism.
-ScaleCube supports inter-service communication in transparent way in the sense that developers code has very little boilerplate for inter-service communicating. 
+ScaleCube supports inter-service communication in a transparent way in the sense that developers code has very little boilerplate for inter-service communicating. 
  
 #### Implementing use cases that span multiple services requires careful coordination between the teams.
-ScaleCube allows you to scale your teams as your micro-services architecture grows. managing the services contracts is very similar to the monolithic approach. in fact its possible to develop a monolithic first approach and only scale on demand. the decision to distribute a service is completely packaging issue with no code changes required.
+ScaleCube allows you to scale your teams as your micro-services architecture grows. managing the services contracts is very similar to the monolithic approach. in fact, it's possible to develop a monolithic first approach and only scale on demand. the decision to distribute a service is a complete packaging issue with no code changes required.
 
 ###  ScaleCube Cluster: 
-provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on an efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
+provides a fault-tolerant decentralized peer-to-peer based cluster management service with no single point of failure or single point of bottleneck. It is based on efficient and scalable implementations of cluster membership, gossip protocol and failure detector algorithms and consists of the same name components.
 
 
 ###  ScaleCube Transport: 
