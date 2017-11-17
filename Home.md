@@ -1,5 +1,6 @@
 # Welcome to ScaleCube
 
+# SCALECUBE SERVICES
 Developing distributed applications at scale is not a simple task and feels unnatural as it hides inherent risks and complexities. Microservices is not a silver bullet, it involves dealing with cross-cutting concerns that are inherent to the architecture - one of the main concerns that come with microservices architecture is the stability of the overall system teams will usually prefer a natural growth as stability evolves rather than scaling from day one. 
 
 Developing debugging and testing microservices at scale might become an almost impossible task for smaller development teams, usually, its a practice saved to the big guys. one alternative is to give-up on microservices architecture at first and refactor later which slows down the team productivity. with scalecube you don't have to give up on microservices! scalecube allows you to enjoy both worlds. it separates between the logical entity of a service and its physical attributes. you can now develop the system on same JVM as you would with a monolith and re-package its modules when you feel ready or required to scale. at that point with scalecube breaking the monolith becomes a packaging task rather than a refactoring task.
@@ -9,6 +10,27 @@ Scalecube microservices is a service built based on scalecube cluster which prov
 
 **ScaleCube** is the **embeddable** microservices library for the rapid development of distributed, resilient, reactive applications that scales. It connects distributed microservices in a way that resembles a fabric when viewed collectively. It greatly simplifies and streamlines asynchronous programming and provides a tool-set for managing [microservices architecture](http://microservices.io/patterns/index.html). ScaleCube has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
 
+### ScaleCube Services Features:
+
+* Provision and interconnect microservices as a unified system (cluster)</li>
+* Async RPC with java-8 CompleteableFutures support
+* Reactive Streams support with RxJava.
+* No single-point-of-failure or single-point-of-bottleneck
+* Cluster aware and distributed
+* Modular, flexible deployment models and topology
+* Zero configuration, automatic peer-to-peer service discovery using gossip
+* Simple non-blocking, asynchronous programming model
+* Resilient due to failure detection, fault tolerance, and elasticity
+* Routing and balancing strategies for both stateless and stateful services
+* Low latency and high throughput
+* Takes advantage of the JVM and scales over available cores
+* Embeddable to existing Java applications
+* Message Driven based on google-protocol-buffers
+* Natural Circuit-Breaker due to tight integration with scalecube-cluster failure detector.
+* Support Service instance tagging. 
+
+
+# SCALECUBE CLUSTER
 
 ### SWIM - THE CLUSTER MEMBERSHIP PROTOCOL
 Let’s say that you asked to build a distributed database similar to Cassandra. Your storage system will store and process large amounts of data running on a huge number of commodity servers. In other words, your system will rely on the power of 100s of nodes to manage data.
@@ -59,26 +81,6 @@ Time-bounded Completeness - The basic SWIM protocol detects failures in an avera
 
 A simple improvement suggested by SWIM to mitigate this is by maintaining an array of known members and selecting ping targets in a round-robin fashion. After the array is completely traversed, it is randomly shuffled and the process continues. This provides a finite upper bound on the time units between successive selections of the same target.
 
-## ScaleCube Modules: 
-
-### ScaleCube Services Features:
-
-* Provision and interconnect microservices as a unified system (cluster)</li>
-* Async RPC with java-8 CompleteableFutures support
-* Reactive Streams support with RxJava.
-* No single-point-of-failure or single-point-of-bottleneck
-* Cluster aware and distributed
-* Modular, flexible deployment models and topology
-* Zero configuration, automatic peer-to-peer service discovery using gossip
-* Simple non-blocking, asynchronous programming model
-* Resilient due to failure detection, fault tolerance, and elasticity
-* Routing and balancing strategies for both stateless and stateful services
-* Low latency and high throughput
-* Takes advantage of the JVM and scales over available cores
-* Embeddable to existing Java applications
-* Message Driven based on google-protocol-buffers
-* Natural Circuit-Breaker due to tight integration with scalecube-cluster failure detector.
-* Support Service instance tagging. 
 
 ### How Scalecube can help me?
 Microservices architecture is not a silver bullet and introduces cross-cutting-concerns scale-cube was developed to deal with some of the issues introduced by micro-services architecture:
