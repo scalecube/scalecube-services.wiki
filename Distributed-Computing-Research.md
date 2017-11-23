@@ -1,1 +1,5 @@
-[1] [A SWARM INTELLIGENCE ROUTING ALGORITHM FOR MANETS](http://qav.comlab.ox.ac.uk/papers/ciit04.pdf)
+- [1] [A SWARM INTELLIGENCE ROUTING ALGORITHM FOR MANETS](http://qav.comlab.ox.ac.uk/papers/ciit04.pdf)
+- [2] [SWIM: Scalable Weakly-consistent Infection-style Process Group Membership
+Protocol](http://www.cs.cornell.edu/~asdas/research/dsn02-swim.pdf)
+- [3] [On Scalable and Efficient Distributed Failure Detectors](http://www.cs.cornell.edu/projects/quicksilver/public_pdfs/On%20Scalable.pdf)
+- [4] [Time, Clocks, and the Ordering of Events in a Distributed System](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/Time-Clocks-and-the-Ordering-of-Events-in-a-Distributed-System.pdf)
