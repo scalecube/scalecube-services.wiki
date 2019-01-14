@@ -1,0 +1,1 @@
+Foreign library implementation https://github.com/rsocket/rsocket#rsocket-protocol
