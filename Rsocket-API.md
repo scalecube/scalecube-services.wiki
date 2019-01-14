@@ -1,2 +1,2 @@
 * Foreign library implementation > [Rsocket.io](http://rsocket.io/) / [GIT](https://github.com/rsocket/rsocket#rsocket-protocol)
-* Improvements for scalecube sandbox client > [JS](https://github.com/scalecube/scalecube.github.io/blob/master/api-sandbox/services/RSocketTransport.js)
+* Improvements for scalecube sandbox client > [JS](https://github.com/scalecube/scalecube.github.io/blob/6db78a5f6f306226072060b0bbbd6784fdf54454/api-sandbox/services/RSocketTransport.js#L66)
