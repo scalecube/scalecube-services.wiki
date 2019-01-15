@@ -45,9 +45,9 @@ where:
 
 | Param   | Required | Description |
 | -------- | ----------- | ----------- |
-| q | Required | qulifier to identify an entrypooint | 
+| q | Required | qualifier to identify an entry point | 
 | sid | Required | stream identifier |
-| sig | Optional | completion sigana, no responses after given such type of response for the given stream ID |
+| sig | Optional | completion signal, no responses after given such type of response for the given stream ID |
 | d | Optional | response data, except for completion response |
 
 
