@@ -37,7 +37,7 @@ where:
 }
 ```
 
-and then followed optional the relevant stream [complete](https://github.com/scalecube/scalecube.github.io/blob/6db78a5f6f306226072060b0bbbd6784fdf54454/api-sandbox/services/RSocketTransport.js#L66) signal message:
+and then followed optional (for sandbox client) relevant stream [complete](https://github.com/scalecube/scalecube.github.io/blob/6db78a5f6f306226072060b0bbbd6784fdf54454/api-sandbox/services/RSocketTransport.js#L66) signal message:
 
 ```json
 "Completed!"
