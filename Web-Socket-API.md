@@ -30,7 +30,7 @@ where:
 }
 ```
 
-and then complete of the relevant signal is sent
+and then followed the relevant stream complete signal:
 
 ```json
 {
