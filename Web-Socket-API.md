@@ -1,4 +1,57 @@
-**Response structure regarding the relevant stream behaviou**r:
+**Request example:**
+
+```json
+{
+	"q": "someQualifier",
+	"sid": 1,
+	"d": {
+		"key": "value"
+	}
+}
+```
+
+where:
+
+| Param   | Required | Description |
+| -------- | ----------- | ----------- |
+| q | Required | qulifier to identify an entrypooint | 
+| sid | Required | stream identifier |
+| d | Required | request data |
+
+**Response example:**
+
+```json
+{
+	"q": "/qualifier/req-resp",
+	"sid": 1,
+	"d": {
+		"key": "value"
+	}
+}
+```
+
+and then complete signal
+
+```json
+{
+	"q": "/qualifier/req-resp",
+	"sid": 1,
+	"sig": 1
+}
+
+```
+
+where:
+
+| Param   | Required | Description |
+| -------- | ----------- | ----------- |
+| q | Required | qulifier to identify an entrypooint | 
+| sid | Required | stream identifier |
+| sig | Optional | completion sigana, no responses after given such type of response for the given stream ID |
+| d | Optional | response data, except for completion response |
+
+
+**Response structure regarding the relevant stream behaviour:**
 * "sig":1 - Stream signal successfully completed
 * "sig":2 - Stream signal error occurred
 * "sig":3 - Stream signal cancelled
