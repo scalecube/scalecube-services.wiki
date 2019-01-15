@@ -30,11 +30,10 @@ where:
 }
 ```
 
-and then complete signal
+and then complete of the relevant signal is sent
 
 ```json
 {
-	"q": "/qualifier/req-resp",
 	"sid": 1,
 	"sig": 1
 }
