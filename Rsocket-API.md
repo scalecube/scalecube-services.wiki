@@ -6,10 +6,12 @@ Basically, all the requests handling proceed under the WS protocol so it's impos
 
 ```json
 {
-	"data":{},
         "metadata":{
         "q":"someQualifier"
-        }
+        },
+        "data":{
+                 "key": "value"
+               }
 }
 ```
 
@@ -19,37 +21,33 @@ where:
 | -------- | ----------- | ----------- |
 | metadata | Required | colects object "q" |
 | q | Required | qulifier to identify an entrypooint | 
-| d | Required | request data |
+| data | Required | request data |
 
 **Response example:**
 
 ```json
 {
-	"q": "/qualifier/req-resp",
-	"sid": 1,
-	"d": {
-		"key": "value"
-	}
+        "data":{
+                 "key": "value"
+               },        
+        "metadata":{
+        "q": "/qualifier/req-resp"
+        }
+       
 }
 ```
 
-and then followed the relevant stream complete signal:
+and then followed optional the relevant stream [complete] (https://github.com/scalecube/scalecube.github.io/blob/6db78a5f6f306226072060b0bbbd6784fdf54454/api-sandbox/services/RSocketTransport.js#L66) signal message:
 
 ```json
-{
-	"sid": 1,
-	"sig": 1
-}
-
+"Completed!"
 ```
 
 where:
 
 | Param   | Required | Description |
 | -------- | ----------- | ----------- |
-| q | Required | qualifier to identify an entry point | 
-| sid | Required | stream identifier |
-| sig | Optional | completion signal, no responses after given such type of response for the given stream ID |
-| d | Optional | response data, except for completion response |
-
+| data | Required | response data, except for completion response |
+| metadata | Required | colects object "q" |
+| q | Required | qulifier to identify an entrypooint | 
 
