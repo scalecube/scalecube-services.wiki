@@ -1,6 +1,7 @@
-### Q: is it possible to register several services in same jvm behind fixed port?
+Q: is it possible to register several services in same jvm behind fixed port?
+---
 
-A: you can control what port you want and have all services in one jvm actually scalecube-services is very flexible about that and you can scale later at any given point of time the deployment and packaging is totally decoupled from development.
+you can control what port you want and have all services in one jvm actually scalecube-services is very flexible about that and you can scale later at any given point of time the deployment and packaging is totally decoupled from development.
 
 in the example bellow lets register 3 services (A,B,C) in same Microservices node (same jvm) and set the transport port to 3800 (fixed) and discovery port 4800 (fixed)
 
@@ -20,4 +21,5 @@ Microservices ms = Microservices.builder()
 
 the only limitation is that you cant register same service in same microservice instance but you can register same service under same jvm (different ports)
 by same service i mean same service interface (same service name and same service method )
+
 ----
