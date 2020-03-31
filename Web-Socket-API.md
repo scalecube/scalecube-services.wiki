@@ -17,6 +17,9 @@ where:
 | q | Required | qulifier to identify an entrypooint | 
 | sid | Required | stream identifier |
 | d | Required | request data |
+| sig | Optional | 3 value means cancel running, no responses after given such type of response for the given stream ID |
+
+
 
 **Response example:**
 
