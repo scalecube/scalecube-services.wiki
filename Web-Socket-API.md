@@ -37,6 +37,7 @@ and then followed the relevant stream complete signal:
 
 ```json
 {
+        "q": "/qualifier/req-resp"
 	"sid": 1,
 	"sig": 1
 }
